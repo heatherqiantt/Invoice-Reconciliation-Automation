@@ -64,12 +64,12 @@ The workflow uses Google Apps Script and spreadsheet formulas to automate repeti
 
 The following fictional data illustrates the reconciliation process.
 
-| Invoice Week | Tracking Number | Pickup Date | Service Type | Invoice Section | Weight| 
-|---|---:|---:|---:|---:|---|
-| MMDDYYY | 1ZXXXXXXXXXXXXXXXX | MMDDYYY | Worldwide Express Saver | Outbound/Worldwide Service | 0 | 
-| MMDDYYY | 1ZXXXXXXXXXXXXXXXX | MMDDYYY | Express Saver| Adjustments & Other Charges/Shipping Charge Corrections | 9 |
-| MMDDYYY | 1ZXXXXXXXXXXXXXXXX | MMDDYYY | Expedited | Inbound/UPS Returns | 15 |
-| MMDDYYY | 1ZXXXXXXXXXXXXXXXX | MMDDYYY | Standard | Void Credits/UPS Internet Shipping Voids| 48 |
+| Invoice Week | Tracking Number | Pickup Date | Service Type | Invoice Section | Weight| Receiver |
+|---|---:|---:|---:|---:|---:|---|
+| MMDDYYY | 1ZXXXXXXXXXXXXXXXX | MMDDYYY | Worldwide Express Saver | Outbound/Worldwide Service | 0 | Jane Smith|
+| MMDDYYY | 1ZXXXXXXXXXXXXXXXX | MMDDYYY | Express Saver| Adjustments & Other Charges/Shipping Charge Corrections | 9 | Jason Williams| 
+| MMDDYYY | 1ZXXXXXXXXXXXXXXXX | MMDDYYY | Expedited | Inbound/UPS Returns | 15 | Peter Case |
+| MMDDYYY | 1ZXXXXXXXXXXXXXXXX | MMDDYYY | Standard | Void Credits/UPS Internet Shipping Voids| 48 | James Yates| 
 
 A variance triggers further investigation to determine whether the additional charge is legitimate or requiresa billing correction.
 
