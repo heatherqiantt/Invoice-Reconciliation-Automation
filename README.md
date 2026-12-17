@@ -64,12 +64,12 @@ The workflow uses Google Apps Script and spreadsheet formulas to automate repeti
 
 The following fictional data illustrates the reconciliation process.
 
-| Shipment | Expected | Billed | Variance | Status |
+| Invoice Week | Tracking Number | Pickup Date | Service Type | Invoice Section |
 |---|---:|---:|---:|---|
-| SHP001 | $25.00 | $25.00 | $0.00 | Matched |
-| SHP002 | $42.00 | $55.00 | $13.00 | Review |
-| SHP003 | $18.50 | $18.50 | $0.00 | Matched |
-| SHP004 | $36.00 | $48.00 | $12.00 | Review |
+| MMDDYYY | 1ZXXXXXXXXXXXXXXXX | MMDDYYY | Worldwide Express Saver | Outbound/Worldwide Service |
+| MMDDYYY | 1ZXXXXXXXXXXXXXXXX | MMDDYYY | Express Saver| Adjustments & Other Charges/Shipping Charge Corrections |
+| MMDDYYY | 1ZXXXXXXXXXXXXXXXX | MMDDYYY | Expedited | Inbound/UPS Returns |
+| MMDDYYY | 1ZXXXXXXXXXXXXXXXX | MMDDYYY | Standard | Void Credits/UPS Internet Shipping Voids|
 
 A variance triggers further investigation to determine whether the additional charge is legitimate or requiresa billing correction.
 
