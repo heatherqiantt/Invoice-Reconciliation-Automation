@@ -67,9 +67,9 @@ The following fictional data illustrates the reconciliation process.
 |Invoice Week|Tracking Number|Pickup Date|Service Type|Invoice Section|Weight|Receiver|UPS Billed Total|UPS Incentive Total|Incentive Percentage|Matched Tracking Number|Matched PSO# or Item#|Match Status|Service Type|Package Type|Retail Fee|Reconcile Reason|
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
 |MMDDYYY|1ZXXXXXXXXXXXXXXXX|MMDDYYY|Worldwide Express Saver|Outbound/Worldwide Service|0|Jane Smith|x|Y|Z|1ZXXXXXXXXXXXXXXXX|56947|Exact match|ES|L|a|Flag: incentive % < 45%|
-|MMDDYYY|1ZXXXXXXXXXXXXXXXX|MMDDYYY|Express Save|Adjustments|9|Jason Williams|x|Y|Z|1ZXXXXXXXXXXXXXXXX|L-4961|Exact match|ES|B|a|
-|MMDDYYY|1ZXXXXXXXXXXXXXXXX|MMDDYYY|Expedited|Inbound/UPS Returns|15|Peter Case|x|Y|Z|1ZXXXXXXXXXXXXXXXX|LP-256|No Match Found|ED|B|a|
-|MMDDYYY|1ZXXXXXXXXXXXXXXXX|MMDDYYY|Standard|Void Credits|48|James Yates|x|Y|Z|1ZXXXXXXXXXXXXXXXX|E-2627|No Match Found|S|P|a|
+|MMDDYYY|1ZXXXXXXXXXXXXXXXX|MMDDYYY|Express Save|Adjustments|9|Jason Williams|x|Y|Z|1ZXXXXXXXXXXXXXXXX|L-4961|Exact match|ES|B|a|Retail Fee < UPS Billed|
+|MMDDYYY|1ZXXXXXXXXXXXXXXXX|MMDDYYY|Expedited|Inbound/UPS Returns|15|Peter Case|x|Y|Z|1ZXXXXXXXXXXXXXXXX|LP-256|No Match Found|ED|B|a|Flag: incentive % < 45%|
+|MMDDYYY|1ZXXXXXXXXXXXXXXXX|MMDDYYY|Standard|Void Credits|48|James Yates|x|Y|Z|1ZXXXXXXXXXXXXXXXX|E-2627|No Match Found|S|P|a|Retail Fee < UPS Billed|
 
 A variance triggers further investigation to determine whether the additional charge is legitimate or requiresa billing correction.
 
